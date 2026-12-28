@@ -4,6 +4,8 @@
   "private": true,
   "description": "Premium Apple-inspired GitHub profile assets exported as PNG and GIF.",
   "scripts": {
+    "studio": "node studio-server.js",
+    "build:readme": "readme-aura build",
     "generate": "node generate-svg.js",
     "generate:snake": "node generate-snake-gif.js"
   },
@@ -15,5 +17,8 @@
     "pngjs": "^7.0.0",
     "puppeteer": "^24.10.2",
     "simple-icons": "^16.23.0"
+  },
+  "devDependencies": {
+    "readme-aura": "^1.0.20"
   }
 }

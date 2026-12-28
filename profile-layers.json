@@ -1,0 +1,198 @@
+{
+  "hero": {
+    "width": 848,
+    "height": 320,
+    "background": "#09090F",
+    "layers": [
+      {
+        "id": "hero-surface",
+        "type": "surface",
+        "name": "Surface Gradient",
+        "visible": true,
+        "topColor": "#16161E",
+        "topOpacity": 0.52,
+        "bottomColor": "#09090F",
+        "bottomOpacity": 0.96
+      },
+      {
+        "id": "hero-cobalt",
+        "type": "glow",
+        "name": "Glow: Cobalt",
+        "visible": true,
+        "color": "#3455FF",
+        "cx": 14,
+        "cy": 66,
+        "r": 64,
+        "opacity": 0.12
+      },
+      {
+        "id": "hero-lavender",
+        "type": "glow",
+        "name": "Glow: Lavender",
+        "visible": true,
+        "color": "#B8A1FF",
+        "cx": 78,
+        "cy": 94,
+        "r": 79,
+        "opacity": 0.16
+      },
+      {
+        "id": "hero-lavender-top",
+        "type": "glow",
+        "name": "Glow: Lavender Top",
+        "visible": true,
+        "color": "#B8A1FF",
+        "cx": 100,
+        "cy": 0,
+        "r": 86,
+        "opacity": 0.18
+      },
+      {
+        "id": "hero-rim",
+        "type": "rim",
+        "name": "Top Highlight Line",
+        "visible": true,
+        "color": "#B8A1FF",
+        "opacity": 0.34
+      },
+      {
+        "id": "hero-name-1",
+        "type": "text",
+        "name": "Text: MATHEUS",
+        "visible": true,
+        "text": "MATHEUS",
+        "x": 196,
+        "y": 50,
+        "fontSize": 88,
+        "fontWeight": 400,
+        "letterSpacing": -3,
+        "color": "#F5F5F7",
+        "opacity": 1
+      },
+      {
+        "id": "hero-name-2",
+        "type": "text",
+        "name": "Text: SARAIVA",
+        "visible": true,
+        "text": "SARAIVA",
+        "x": 196,
+        "y": 133,
+        "fontSize": 88,
+        "fontWeight": 400,
+        "letterSpacing": -3,
+        "color": "#F5F5F7",
+        "opacity": 1
+      },
+      {
+        "id": "hero-caption-1",
+        "type": "text",
+        "name": "Caption: Role",
+        "visible": true,
+        "text": "FRONT-END & INTERFACES",
+        "x": 198,
+        "y": 236,
+        "fontSize": 11,
+        "fontWeight": 400,
+        "letterSpacing": 1.8,
+        "color": "#9696A6",
+        "opacity": 1
+      },
+      {
+        "id": "hero-caption-2",
+        "type": "text",
+        "name": "Caption: Studio",
+        "visible": true,
+        "text": "NOVA STUDIO · @POLVORAA",
+        "x": 198,
+        "y": 252,
+        "fontSize": 11,
+        "fontWeight": 400,
+        "letterSpacing": 1.8,
+        "color": "#9696A6",
+        "opacity": 1
+      },
+      {
+        "id": "hero-spider",
+        "type": "spider",
+        "name": "Vector: Spider",
+        "visible": true,
+        "x": 289,
+        "y": 71,
+        "width": 460,
+        "height": 238,
+        "rotation": 0,
+        "color": "#B8A1FF",
+        "opacity": 1
+      }
+    ]
+  },
+  "bento": {
+    "showCloudsGif": true,
+    "showRightCards": true,
+    "topCard": {
+      "title": "Interface systems",
+      "subtitle": "Components and typography",
+      "glowColor": "#3455FF",
+      "glowOpacity": 0.14
+    },
+    "bottomCard": {
+      "title": "Design to code",
+      "subtitle": "From Figma to production",
+      "glowColor": "#B8A1FF",
+      "glowOpacity": 0.14
+    }
+  },
+  "stack": {
+    "visible": true,
+    "label": "Stack",
+    "cobaltOpacity": 0.08,
+    "lavenderOpacity": 0.1,
+    "row1": [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "HTML",
+      "CSS"
+    ],
+    "row2": [
+      "MongoDB",
+      "Power BI",
+      "Figma",
+      "SVG"
+    ]
+  },
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/polvoraa",
+      "primary": true,
+      "visible": true
+    },
+    {
+      "id": "x",
+      "label": "X / Twitter",
+      "url": "https://x.com/polvoraa",
+      "primary": false,
+      "visible": true
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "url": "https://t.me/polvoraa",
+      "primary": false,
+      "visible": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:polvoraa@gmail.com",
+      "primary": false,
+      "visible": true
+    }
+  ],
+  "snake": {
+    "visible": true
+  }
+}
